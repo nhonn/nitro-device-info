@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to `nitro-device-info` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Until 1.0, minor versions may contain breaking changes.
+
+## [0.1.0] - 2026-12-03
+
+### Added
+
+- `DeviceInfo` Nitro module for NitroUI apps, with Swift and Kotlin implementations.
+- `getDeviceDetails`: brand, manufacturer, model, marketing name, hardware ID, product name, device name, device type, year class, CPU architectures, OS name, version, build ID and fingerprint, Android API level, app name, bundle ID, version, build number, installer, emulator and root flags, notch and Dynamic Island, physical memory and the Java heap limit.
+- `getPowerState` and `addOnPowerStateChangedListener`: battery level, battery state and power saving.
+- `getUsedMemory`, `getFontScale`, `getVendorId`, `isHeadphonesConnected`, `isPasscodeSet`, `isLocationEnabled`, `getUserAgent`, `getSystemFeatures` and `hasSystemFeature`.
+
+[0.1.0]: https://github.com/nhonn/nitro-ui-device-info/commits/master

@@ -1,0 +1,66 @@
+{
+  "name": "nitro-device-info",
+  "version": "0.1.0",
+  "description": "Device, app, power and memory information for NitroUI apps, built with Nitro 1.0.",
+  "type": "module",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "nitro.json",
+    "Package.swift",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "specs": "bun run --bun nitrogen",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.138.g43e09c161101"
+  },
+  "peerDependencies": {
+    "nitro-ui-renderer": ">=0.3.0"
+  },
+  "devDependencies": {
+    "nitrogen": "1.0.0-alpha.nightly.138.g43e09c161101"
+  },
+  "keywords": [
+    "nitro-ui",
+    "nitro",
+    "nitro-modules",
+    "device-info",
+    "device",
+    "battery",
+    "memory",
+    "ios",
+    "android"
+  ],
+  "license": "MIT",
+  "author": "Noah Nguyen <noahnguyen078@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhonn/nitro-ui-device-info.git",
+    "directory": "packages/nitro-device-info"
+  },
+  "homepage": "https://github.com/nhonn/nitro-ui-device-info#readme",
+  "bugs": {
+    "url": "https://github.com/nhonn/nitro-ui-device-info/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

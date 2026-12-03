@@ -1,0 +1,6 @@
+export { DeviceInfo } from './DeviceInfo.nitro'
+export type { BatteryState } from './types/BatteryState'
+export type { DeviceDetails } from './types/DeviceDetails'
+export type { DeviceType } from './types/DeviceType'
+export type { ListenerSubscription } from './types/ListenerSubscription'
+export type { PowerState } from './types/PowerState'
