@@ -9,12 +9,13 @@ Device, app, battery, memory and storage information for [NitroUI](https://nitro
 bun add nitro-device-info
 ```
 
-Requires `nitro-ui-renderer` 0.3.0 or later. Setup and API: [package README](packages/nitro-device-info/README.md).
+Requires `nitro-ui-renderer` 0.3.0 or later. Docs: [nitro-device-info.otterspark.xyz](https://nitro-device-info.otterspark.xyz). Setup and API: [package README](packages/nitro-device-info/README.md).
 
 | Path                                                       | Contents                                                                                                                                                                                                                                               |
 | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [`packages/nitro-device-info`](packages/nitro-device-info) | The published package: `DeviceInfo` spec, Swift and Kotlin implementations and Swift package. See its [README](packages/nitro-device-info/README.md).                                                                                                  |
 | [`example`](example)                                       | A NitroUI app that shows every value, and the native harness tests.                                                                                                                                                                                    |
+| [`website`](website)                                       | The Docusaurus documentation site, deployed to [nitro-device-info.otterspark.xyz](https://nitro-device-info.otterspark.xyz). Run `bun install && bun run start` in it.                                                                                 |
 | [`.agents/skills`](.agents/skills)                         | Nitro and NitroUI agent skills from [margelo/react-native-skills](https://github.com/margelo/react-native-skills/tree/main/skills) and [margelo/nitro-ui](https://github.com/margelo/nitro-ui/tree/main/.agents/skills), pinned in `skills-lock.json`. |
 
 ## Develop
