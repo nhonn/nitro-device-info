@@ -1,6 +1,6 @@
 # nitro-device-info
 
-[![CI](https://github.com/nhonn/nitro-ui-device-info/actions/workflows/ci.yml/badge.svg)](https://github.com/nhonn/nitro-ui-device-info/actions/workflows/ci.yml)
+[![CI](https://github.com/nhonn/nitro-device-info/actions/workflows/ci.yml/badge.svg)](https://github.com/nhonn/nitro-device-info/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/nitro-device-info)](https://www.npmjs.com/package/nitro-device-info)
 
 Device, app, battery, memory and storage information for [NitroUI](https://nitro-ui.com) apps, built with Nitro 1.0 (`nitro-core` `1.0.0-alpha.nightly.138`).

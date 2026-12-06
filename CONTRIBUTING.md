@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve `nitro-device-info`. Bug reports, fixes and documentation improvements are welcome. Report a bug with the [bug template](https://github.com/nhonn/nitro-ui-device-info/issues/new/choose).
+Thanks for helping improve `nitro-device-info`. Bug reports, fixes and documentation improvements are welcome. Report a bug with the [bug template](https://github.com/nhonn/nitro-device-info/issues/new/choose).
 
 ## Set up
 

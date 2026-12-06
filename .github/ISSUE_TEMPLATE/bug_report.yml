@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in nitro-ui-device-info does not work as documented.
+description: Something in nitro-device-info does not work as documented.
 labels: [bug]
 body:
   - type: textarea

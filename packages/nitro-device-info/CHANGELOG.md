@@ -11,4 +11,4 @@ All notable changes to `nitro-device-info` are documented here. The format follo
 - `getPowerState` and `addOnPowerStateChangedListener`: battery level, battery state and power saving.
 - `getUsedMemory`, `getFontScale`, `getVendorId`, `isHeadphonesConnected`, `isPasscodeSet`, `isLocationEnabled`, `getUserAgent`, `getSystemFeatures` and `hasSystemFeature`.
 
-[0.1.0]: https://github.com/nhonn/nitro-ui-device-info/commits/master
+[0.1.0]: https://github.com/nhonn/nitro-device-info/commits/master

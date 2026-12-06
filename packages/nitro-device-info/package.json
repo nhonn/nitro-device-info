@@ -53,12 +53,12 @@
   "author": "Noah Nguyen <noahnguyen078@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nhonn/nitro-ui-device-info.git",
+    "url": "git+https://github.com/nhonn/nitro-device-info.git",
     "directory": "packages/nitro-device-info"
   },
-  "homepage": "https://github.com/nhonn/nitro-ui-device-info#readme",
+  "homepage": "https://github.com/nhonn/nitro-device-info#readme",
   "bugs": {
-    "url": "https://github.com/nhonn/nitro-ui-device-info/issues"
+    "url": "https://github.com/nhonn/nitro-device-info/issues"
   },
   "publishConfig": {
     "access": "public"
