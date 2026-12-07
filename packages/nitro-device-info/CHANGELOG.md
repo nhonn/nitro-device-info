@@ -2,6 +2,13 @@
 
 All notable changes to `nitro-device-info` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Until 1.0, minor versions may contain breaking changes.
 
+## [0.1.1] - 2026-12-07
+
+### Changed
+
+- Verified with NitroUI 0.4.0. The `nitro-ui-renderer` peer range `>=0.3.0` already covers it; no API or native changes.
+- Docs: NitroUI 0.4.0 still pins `nitro-core` nightly `.137`, so apps keep the `nitro-core` and `nitrogen` overrides.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
@@ -11,4 +18,5 @@ All notable changes to `nitro-device-info` are documented here. The format follo
 - `getPowerState` and `addOnPowerStateChangedListener`: battery level, battery state and power saving.
 - `getUsedMemory`, `getFontScale`, `getVendorId`, `isHeadphonesConnected`, `isPasscodeSet`, `isLocationEnabled`, `getUserAgent`, `getSystemFeatures` and `hasSystemFeature`.
 
-[0.1.0]: https://github.com/nhonn/nitro-ui-device-info/commits/master
+[0.1.1]: https://github.com/nhonn/nitro-ui-device-info/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/nhonn/nitro-ui-device-info/commits/v0.1.0

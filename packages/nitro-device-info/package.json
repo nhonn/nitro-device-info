@@ -1,6 +1,6 @@
 {
   "name": "nitro-device-info",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Device, app, power and memory information for NitroUI apps, built with Nitro 1.0.",
   "type": "module",
   "module": "./src/index.ts",

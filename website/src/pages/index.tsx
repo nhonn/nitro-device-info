@@ -73,7 +73,7 @@ function Hero() {
   return (
     <header className={styles.hero}>
       <div className={styles.heroMeta}>
-        <span className={styles.badgeNew}>0.1.0</span>
+        <span className={styles.badgeNew}>0.1.1</span>
         <span>NitroUI · Nitro 1.0 · Swift and Kotlin</span>
       </div>
       {/* 80px display, -2px tracking: keep it to two short lines. */}

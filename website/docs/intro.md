@@ -34,7 +34,7 @@ Every method is synchronous except `isLocationEnabled` and `getUserAgent`, which
 
 | Requirement         | Version                                         |
 | ------------------- | ----------------------------------------------- |
-| `nitro-ui-renderer` | 0.3.0 or later (peer dependency)                |
+| `nitro-ui-renderer` | 0.3.0 or later (tested with 0.4.0)              |
 | `nitro-core`        | `1.0.0-alpha.nightly.138.g43e09c161101` exactly |
 | iOS                 | 16 or later                                     |
 
