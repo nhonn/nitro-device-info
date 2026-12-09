@@ -1,0 +1,186 @@
+---
+title: Device info for NitroUI
+description: Device, app, power and memory information for NitroUI apps, built with Nitro 1.0.
+template: splash
+editUrl: false
+hero:
+  title: Know the device, skip the prompts.
+  tagline: Device, app, power and memory information for NitroUI apps. Nothing it reads needs a runtime permission, a manifest permission or an iOS privacy manifest reason.
+  actions:
+    - text: Get started
+      link: /docs/getting-started/quick-start
+      variant: primary
+    - text: API reference
+      link: /docs/api/device-info
+      variant: secondary
+---
+
+import { CardGrid, LinkCard, Tabs, TabItem } from '@astrojs/starlight/components'
+
+<p class="hero-meta">
+  <span class="badge-new">0.1.1</span> NitroUI · Nitro 1.0 · Swift and Kotlin
+</p>
+
+```sh
+bun add nitro-device-info
+```
+
+## One object, four areas
+
+DeviceInfo exposes static methods only: nothing to construct, nothing to initialize.
+
+<div class="product-matrix">
+  <a class="product-card coral" href="/docs/guides/device-details">
+    <span class="card-eyebrow">getDeviceDetails()</span>
+    <span class="card-title">Device and app</span>
+    <span class="card-tagline">
+      Model, OS, app version, notch, emulator and root flags. Read once, cached.
+    </span>
+    <span class="card-mark">26 fields</span>
+  </a>
+  <a class="product-card blue" href="/docs/guides/power-state">
+    <span class="card-eyebrow">getPowerState()</span>
+    <span class="card-title">Battery and power</span>
+    <span class="card-tagline">
+      Level, charging state and Low Power Mode, with a listener that fires on change.
+    </span>
+    <span class="card-mark">Live</span>
+  </a>
+  <a class="product-card magenta" href="/docs/api/device-info#getusedmemory">
+    <span class="card-eyebrow">getUsedMemory()</span>
+    <span class="card-title">Memory</span>
+    <span class="card-tagline">
+      The footprint on iOS, the proportional set size on Android, plus physical memory.
+    </span>
+    <span class="card-mark">Bytes</span>
+  </a>
+  <a class="product-card dark" href="/docs/guides/privacy">
+    <span class="card-eyebrow">No permissions</span>
+    <span class="card-title">Privacy first</span>
+    <span class="card-tagline">
+      No prompt, no manifest permission, no required reason API declaration.
+    </span>
+    <span class="card-mark">0 prompts</span>
+  </a>
+</div>
+
+## Native where it counts
+
+Swift and Kotlin implementations, verified by harness tests on a simulator and an emulator in CI.
+
+<CardGrid>
+  <LinkCard
+    title="Synchronous reads"
+    description="Ten of twelve methods return directly through Nitro, with no bridge round trip."
+    href="/docs/api/device-info"
+  />
+  <LinkCard
+    title="Async where it blocks"
+    description="Location services and the user agent resolve promises off the main thread."
+    href="/docs/api/device-info#getuseragent"
+  />
+  <LinkCard
+    title="Marketing names"
+    description="iOS maps machine names such as iPhone17,1 to iPhone 16 Pro and a release year."
+    href="/docs/guides/device-details#model-name"
+  />
+  <LinkCard
+    title="Observe only when asked"
+    description="The power observer starts with the first listener and stops with the last."
+    href="/docs/guides/power-state#what-it-costs"
+  />
+  <LinkCard
+    title="Emulator and root flags"
+    description="Heuristics for jailbreaks, root and emulators, false on simulator images."
+    href="/docs/guides/device-details#emulator-and-root-flags"
+  />
+  <LinkCard
+    title="Vendor ID"
+    description="identifierForVendor on iOS, ANDROID_ID on Android, with no permission."
+    href="/docs/guides/privacy#identifiers"
+  />
+  <LinkCard
+    title="Device type"
+    description="Phone, tablet, TV or desktop, including iPhone apps running on a Mac."
+    href="/docs/guides/device-details#device-type"
+  />
+  <LinkCard
+    title="Documented differences"
+    description="The source of every field per platform, and which ones are absent."
+    href="/docs/guides/platform-differences"
+  />
+</CardGrid>
+
+## Read, subscribe, await
+
+Plain function calls for fixed values, one listener for power, promises for the two reads that may block. [Read the guides](/docs/guides/power-state).
+
+<Tabs>
+  <TabItem label="Quick start">
+    ```ts
+    import { DeviceInfo } from 'nitro-device-info'
+
+    const { modelName, systemName, systemVersion } =
+      DeviceInfo.getDeviceDetails()
+    const { batteryLevel, batteryState } = DeviceInfo.getPowerState()
+    const usedBytes = DeviceInfo.getUsedMemory()
+    ```
+
+  </TabItem>
+  <TabItem label="Power listener">
+    ```ts
+    const [power, setPower] = useState(() => DeviceInfo.getPowerState())
+
+    useEffect(() => {
+      const subscription =
+        DeviceInfo.addOnPowerStateChangedListener(setPower)
+      return () => subscription.remove()
+    }, [])
+    ```
+
+  </TabItem>
+  <TabItem label="Promises">
+    ```ts
+    const locationOn = await DeviceInfo.isLocationEnabled()
+
+    try {
+      // The first call loads the platform web view.
+      const userAgent = await DeviceInfo.getUserAgent()
+    } catch (error) {
+      // Rejects when the web view returns no user agent.
+    }
+    ```
+
+  </TabItem>
+</Tabs>
+
+<div class="stats">
+  <div class="stat">
+    <span class="stat-value">12</span>
+    <span class="stat-label">Static methods</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">26</span>
+    <span class="stat-label">DeviceDetails fields</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">0</span>
+    <span class="stat-label">Permissions required</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">iOS 16+</span>
+    <span class="stat-label">Minimum iOS</span>
+  </div>
+</div>
+
+<div class="promo">
+  <div>
+    <p class="promo-title">Add it to your NitroUI app</p>
+    <p class="promo-text">
+      One package, one prepare step. Requires nitro-ui-renderer 0.3.0 or later.
+    </p>
+  </div>
+  <a class="promo-button" href="/docs/getting-started/installation">
+    Start the setup
+  </a>
+</div>

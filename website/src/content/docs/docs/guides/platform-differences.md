@@ -3,8 +3,6 @@ title: Platform differences
 description: The source of every value on iOS and Android, and which fields are absent on one platform.
 ---
 
-# Platform differences
-
 ## `DeviceDetails` fields
 
 | Field                          | iOS                                                                   | Android                                                      |
@@ -34,7 +32,7 @@ description: The source of every value on iOS and Android, and which fields are 
 
 Sizes are bytes. Fields marked absent are `undefined` on that platform; their TypeScript types are optional.
 
-:::info
+:::note
 `deviceName` on iOS 16 and later returns the generic model (`iPhone`) unless the app has Apple's user-assigned device name entitlement.
 :::
 

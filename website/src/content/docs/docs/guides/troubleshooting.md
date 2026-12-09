@@ -3,15 +3,13 @@ title: Troubleshooting
 description: Common surprises and their causes.
 ---
 
-# Troubleshooting
-
 ## `nitro-ui prepare` fails on the `nitro-core` version
 
-The package pins `nitro-core` `1.0.0-alpha.nightly.138.g43e09c161101`, and the NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK. Override `nitro-core` and `nitrogen` in the app's `package.json` as shown in [Installation](../getting-started/installation.md#align-nitro-core), then run `bun install` and `bun run nitro-ui prepare`.
+The package pins `nitro-core` `1.0.0-alpha.nightly.138.g43e09c161101`, and the NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK. Override `nitro-core` and `nitrogen` in the app's `package.json` as shown in [Installation](/docs/getting-started/installation#align-nitro-core), then run `bun install` and `bun run nitro-ui prepare`.
 
 ## `modelName` is `iPhone` or `iPad`
 
-The device is newer than the model table in the installed version of the package, so `modelName` falls back to `model` and `deviceYearClass` is absent. `deviceId` still holds the machine name, such as `iPhone18,3`. See [Device details](./device-details.md#model-name).
+The device is newer than the model table in the installed version of the package, so `modelName` falls back to `model` and `deviceYearClass` is absent. `deviceId` still holds the machine name, such as `iPhone18,3`. See [Device details](/docs/guides/device-details#model-name).
 
 ## `deviceName` is the generic model on iOS
 
@@ -27,7 +25,7 @@ The iOS simulator has no battery. On a device, the module turns on battery monit
 
 ## The power listener does not fire on subscribe
 
-It runs only when a field changes. Read `getPowerState()` for the initial value; see [Power state](./power-state.md#when-the-listener-runs).
+It runs only when a field changes. Read `getPowerState()` for the initial value; see [Power state](/docs/guides/power-state#when-the-listener-runs).
 
 ## The first `getUserAgent()` call is slow
 

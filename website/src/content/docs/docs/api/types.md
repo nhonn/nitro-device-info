@@ -3,8 +3,6 @@ title: Types
 description: DeviceDetails, PowerState, BatteryState, DeviceType and ListenerSubscription.
 ---
 
-# Types
-
 All types are exported from the package root:
 
 ```ts
@@ -19,7 +17,7 @@ import type {
 
 ## DeviceDetails
 
-Device and app values that stay the same while the app runs, returned by [`getDeviceDetails()`](./device-info.md#getdevicedetails). Optional fields are absent on one platform; [Platform differences](../guides/platform-differences.md) lists the source of each.
+Device and app values that stay the same while the app runs, returned by [`getDeviceDetails()`](/docs/api/device-info#getdevicedetails). Optional fields are absent on one platform; [Platform differences](/docs/guides/platform-differences) lists the source of each.
 
 | Field                  | Type                        | Description                                                                                                       |
 | ---------------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------- |
@@ -52,7 +50,7 @@ Device and app values that stay the same while the app runs, returned by [`getDe
 
 ## PowerState
 
-The battery and power-saving state, returned by [`getPowerState()`](./device-info.md#getpowerstate) and passed to power state listeners.
+The battery and power-saving state, returned by [`getPowerState()`](/docs/api/device-info#getpowerstate) and passed to power state listeners.
 
 | Field          | Type                            | Description                                                                                |
 | -------------- | ------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -95,4 +93,4 @@ interface ListenerSubscription {
 }
 ```
 
-A registered listener, returned by [`addOnPowerStateChangedListener`](./device-info.md#addonpowerstatechangedlistener). Call `remove()` to stop receiving events; calling it again does nothing.
+A registered listener, returned by [`addOnPowerStateChangedListener`](/docs/api/device-info#addonpowerstatechangedlistener). Call `remove()` to stop receiving events; calling it again does nothing.

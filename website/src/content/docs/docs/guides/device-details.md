@@ -3,9 +3,7 @@ title: Device details
 description: Where the model name, device type, year class, notch and emulator and root flags come from.
 ---
 
-# Device details
-
-`getDeviceDetails()` returns a [`DeviceDetails`](../api/types.md#devicedetails) object. The native side builds it once, on the first call, and returns the cached value after that. This page covers the fields that are derived rather than read straight from an OS property.
+`getDeviceDetails()` returns a [`DeviceDetails`](/docs/api/types#devicedetails) object. The native side builds it once, on the first call, and returns the cached value after that. This page covers the fields that are derived rather than read straight from an OS property.
 
 ## Model name
 
@@ -55,7 +53,7 @@ The iOS table covers the iPhone and iPad models that run iOS 16, the package's m
 
 ## Emulator and root flags
 
-:::warning
+:::caution
 `isRooted` is a heuristic that a determined user can defeat. Do not use it as a security boundary.
 :::
 
@@ -68,4 +66,4 @@ The iOS table covers the iPhone and iPad models that run iOS 16, the package's m
 
 ## Memory
 
-`totalMemory` is the device's physical memory in bytes. On Android, `maxMemory` adds the Java heap limit (`Runtime.maxMemory`); it is absent on iOS. For the memory the app uses right now, call [`getUsedMemory()`](../api/device-info.md#getusedmemory).
+`totalMemory` is the device's physical memory in bytes. On Android, `maxMemory` adds the Java heap limit (`Runtime.maxMemory`); it is absent on iOS. For the memory the app uses right now, call [`getUsedMemory()`](/docs/api/device-info#getusedmemory).

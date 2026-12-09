@@ -3,9 +3,7 @@ title: Power state
 description: Read the battery level, charging state and power saving, and observe changes.
 ---
 
-# Power state
-
-`getPowerState()` returns a [`PowerState`](../api/types.md#powerstate):
+`getPowerState()` returns a [`PowerState`](/docs/api/types#powerstate):
 
 | Field          | Type                                               | Meaning                                                                   |
 | -------------- | -------------------------------------------------- | ------------------------------------------------------------------------- |

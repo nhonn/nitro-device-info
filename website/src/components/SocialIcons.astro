@@ -1,0 +1,14 @@
+---
+import Default from '@astrojs/starlight/components/SocialIcons.astro'
+
+const links = [
+  { label: 'Guides', href: '/docs/guides/power-state' },
+  { label: 'API', href: '/docs/api/device-info' },
+  { label: 'Changelog', href: '/docs/resources/changelog' },
+]
+---
+
+<nav class="header-links" aria-label="Main">
+  {links.map(({ label, href }) => <a href={href}>{label}</a>)}
+</nav>
+<Default />

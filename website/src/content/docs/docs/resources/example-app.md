@@ -3,8 +3,6 @@ title: Example app
 description: The NitroUI app in example/ that shows every value and runs the native harness tests.
 ---
 
-# Example app
-
 [`example/`](https://github.com/nhonn/nitro-device-info/tree/master/example) is a NitroUI app that shows every value the package reads, on one scrolling screen:
 
 - every `DeviceDetails` field, read once with `useState(() => DeviceInfo.getDeviceDetails())`;

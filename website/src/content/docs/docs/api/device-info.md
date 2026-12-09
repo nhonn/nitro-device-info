@@ -3,28 +3,26 @@ title: DeviceInfo
 description: Every static method of the DeviceInfo hybrid object.
 ---
 
-# DeviceInfo
-
 ```ts
 import { DeviceInfo } from 'nitro-device-info'
 ```
 
 `DeviceInfo` is a Nitro hybrid object with static methods only; there is nothing to construct. It is implemented by `HybridDeviceInfo` in Swift on iOS and in Kotlin on Android. NitroUI runs JavaScript on the main thread, so every method is entered there.
 
-| Method                                                                        | Returns                                                   |
-| ----------------------------------------------------------------------------- | --------------------------------------------------------- |
-| [`getDeviceDetails()`](#getdevicedetails)                                     | [`DeviceDetails`](./types.md#devicedetails), cached       |
-| [`getPowerState()`](#getpowerstate)                                           | [`PowerState`](./types.md#powerstate)                     |
-| [`addOnPowerStateChangedListener(listener)`](#addonpowerstatechangedlistener) | [`ListenerSubscription`](./types.md#listenersubscription) |
-| [`getUsedMemory()`](#getusedmemory)                                           | `number`, bytes                                           |
-| [`getFontScale()`](#getfontscale)                                             | `number`                                                  |
-| [`getVendorId()`](#getvendorid)                                               | `string \| undefined`                                     |
-| [`isHeadphonesConnected()`](#isheadphonesconnected)                           | `boolean`                                                 |
-| [`isPasscodeSet()`](#ispasscodeset)                                           | `boolean`                                                 |
-| [`isLocationEnabled()`](#islocationenabled)                                   | `Promise<boolean>`                                        |
-| [`getUserAgent()`](#getuseragent)                                             | `Promise<string>`                                         |
-| [`getSystemFeatures()`](#getsystemfeatures)                                   | `string[]`                                                |
-| [`hasSystemFeature(feature)`](#hassystemfeature)                              | `boolean`                                                 |
+| Method                                                                        | Returns                                                        |
+| ----------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| [`getDeviceDetails()`](#getdevicedetails)                                     | [`DeviceDetails`](/docs/api/types#devicedetails), cached       |
+| [`getPowerState()`](#getpowerstate)                                           | [`PowerState`](/docs/api/types#powerstate)                     |
+| [`addOnPowerStateChangedListener(listener)`](#addonpowerstatechangedlistener) | [`ListenerSubscription`](/docs/api/types#listenersubscription) |
+| [`getUsedMemory()`](#getusedmemory)                                           | `number`, bytes                                                |
+| [`getFontScale()`](#getfontscale)                                             | `number`                                                       |
+| [`getVendorId()`](#getvendorid)                                               | `string \| undefined`                                          |
+| [`isHeadphonesConnected()`](#isheadphonesconnected)                           | `boolean`                                                      |
+| [`isPasscodeSet()`](#ispasscodeset)                                           | `boolean`                                                      |
+| [`isLocationEnabled()`](#islocationenabled)                                   | `Promise<boolean>`                                             |
+| [`getUserAgent()`](#getuseragent)                                             | `Promise<string>`                                              |
+| [`getSystemFeatures()`](#getsystemfeatures)                                   | `string[]`                                                     |
+| [`hasSystemFeature(feature)`](#hassystemfeature)                              | `boolean`                                                      |
 
 ## getDeviceDetails
 
@@ -32,7 +30,7 @@ import { DeviceInfo } from 'nitro-device-info'
 static getDeviceDetails(): DeviceDetails
 ```
 
-Returns the device and app values that stay the same while the app runs. They are read on the first call and cached, so every call returns the same values. See [Device details](../guides/device-details.md) for how the derived fields are computed.
+Returns the device and app values that stay the same while the app runs. They are read on the first call and cached, so every call returns the same values. See [Device details](/docs/guides/device-details) for how the derived fields are computed.
 
 ## getPowerState
 
@@ -40,7 +38,7 @@ Returns the device and app values that stay the same while the app runs. They ar
 static getPowerState(): PowerState
 ```
 
-Returns the battery level, whether the battery charges, and whether power saving is on. See [Power state](../guides/power-state.md).
+Returns the battery level, whether the battery charges, and whether power saving is on. See [Power state](/docs/guides/power-state).
 
 ## addOnPowerStateChangedListener
 

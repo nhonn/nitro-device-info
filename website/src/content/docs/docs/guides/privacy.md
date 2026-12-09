@@ -3,8 +3,6 @@ title: Privacy and permissions
 description: Why nitro-device-info needs no permission, and which values it leaves out because of that.
 ---
 
-# Privacy and permissions
-
 Nothing the package reads needs a runtime permission, an Android manifest permission, or an iOS [required reason API](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files/describing-use-of-required-reason-api) declaration in a privacy manifest. Adding it adds no permission prompt and no privacy manifest entry.
 
 ## Not included

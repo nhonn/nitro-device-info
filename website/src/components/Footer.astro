@@ -1,0 +1,56 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro'
+
+const repo = 'https://github.com/nhonn/nitro-device-info'
+const npm = 'https://www.npmjs.com/package/nitro-device-info'
+
+const columns = [
+  {
+    title: 'Get started',
+    items: [
+      { label: 'Overview', href: '/docs' },
+      { label: 'Installation', href: '/docs/getting-started/installation' },
+      { label: 'Quick start', href: '/docs/getting-started/quick-start' },
+    ],
+  },
+  {
+    title: 'Reference',
+    items: [
+      { label: 'DeviceInfo', href: '/docs/api/device-info' },
+      { label: 'Types', href: '/docs/api/types' },
+      { label: 'Platform differences', href: '/docs/guides/platform-differences' },
+    ],
+  },
+  {
+    title: 'Project',
+    items: [
+      { label: 'GitHub', href: repo },
+      { label: 'npm', href: npm },
+      { label: 'Report an issue', href: `${repo}/issues/new/choose` },
+    ],
+  },
+]
+---
+
+<Default />
+<div class="site-footer">
+  <div class="site-footer-columns">
+    {
+      columns.map((column) => (
+        <div>
+          <p class="site-footer-title">{column.title}</p>
+          <ul>
+            {column.items.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+  <p class="site-footer-copyright">
+    MIT License · Copyright © {new Date().getFullYear()} Noah Nguyen
+  </p>
+</div>

@@ -3,8 +3,6 @@ title: Contributing
 description: Set up the repo, run the checks, and work on the docs site.
 ---
 
-# Contributing
-
 Bug reports, fixes and documentation improvements are welcome. Report a bug with the [bug template](https://github.com/nhonn/nitro-device-info/issues/new/choose).
 
 ## Set up
@@ -35,18 +33,18 @@ bun run format:check   # `bun run format` fixes formatting
 bun run typecheck
 ```
 
-Native behaviour is covered by harness tests in `example/__tests__`; see [Example app](./example-app.md#native-harness-tests). Name tests that only apply to one platform `*.ios.harness.ts` or `*.android.harness.ts`.
+Native behaviour is covered by harness tests in `example/__tests__`; see [Example app](/docs/resources/example-app#native-harness-tests). Name tests that only apply to one platform `*.ios.harness.ts` or `*.android.harness.ts`.
 
 ## Docs site
 
-The site is a standalone Docusaurus project in `website/`, outside the root workspaces:
+The site is a standalone [Astro Starlight](https://starlight.astro.build) project in `website/`, outside the root workspaces:
 
 ```sh
 cd website
 bun install
-bun run start        # dev server with hot reload
-bun run typecheck
+bun run dev          # dev server with hot reload
+bun run check        # astro check
 bun run build        # fails on broken links and anchors
 ```
 
-When you change the public API, update `website/docs/api/` and the package README together. The changelog page renders `packages/nitro-device-info/CHANGELOG.md` directly.
+When you change the public API, update `website/src/content/docs/docs/api/` and the package README together. The changelog page renders `packages/nitro-device-info/CHANGELOG.md` directly.

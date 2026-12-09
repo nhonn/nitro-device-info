@@ -3,8 +3,6 @@ title: Quick start
 description: Read device details, observe the battery and resolve the async values in a NitroUI component.
 ---
 
-# Quick start
-
 ## Read device details
 
 `getDeviceDetails()` returns values that stay the same while the app runs. The native side reads them on the first call and caches them, so calling it again is cheap.
@@ -56,6 +54,6 @@ const fontScale = DeviceInfo.getFontScale()
 
 ## Next
 
-- [Power state](../guides/power-state.md): when the listener fires and what it costs.
-- [Platform differences](../guides/platform-differences.md).
-- [Example app](../resources/example-app.md): a screen that shows every value.
+- [Power state](/docs/guides/power-state): when the listener fires and what it costs.
+- [Platform differences](/docs/guides/platform-differences).
+- [Example app](/docs/resources/example-app): a screen that shows every value.
