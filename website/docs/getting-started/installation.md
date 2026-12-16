@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Add nitro-device-info to a NitroUI app and align the nitro-core version.
+description: Add nitro-device-info to a NitroUI app and check the nitro-core version.
 ---
 
 # Installation
@@ -18,22 +18,11 @@ bun run nitro-ui prepare
 
 The package needs `nitro-ui-renderer` 0.3.0 or later. On Android it reads the application context from the renderer's host, which NitroUI attaches before any JavaScript runs.
 
-## Align `nitro-core`
+## `nitro-core` version
 
-The package depends on `nitro-core` `1.0.0-alpha.nightly.138.g43e09c161101` exactly. The NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK.
+The package depends on `nitro-core` `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly, the version that NitroUI 0.3.0 through 0.6.1 pin, so these releases need no `overrides`. The NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK.
 
-:::warning
-NitroUI 0.3.0 and 0.4.0 pin nightly `.137`. An app on a NitroUI release that pins another nightly must override both `nitro-core` and `nitrogen` in its `package.json`.
-:::
-
-```json title="package.json"
-"overrides": {
-  "nitro-core": "1.0.0-alpha.nightly.138.g43e09c161101",
-  "nitrogen": "1.0.0-alpha.nightly.138.g43e09c161101"
-}
-```
-
-Run `bun install` and `bun run nitro-ui prepare` again after adding the overrides.
+If you added `nitro-core` and `nitrogen` overrides for `nitro-device-info` 0.1.1 or earlier, remove them when you update.
 
 ## Permissions
 

@@ -1,6 +1,6 @@
 {
   "name": "nitro-device-info",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Device, app, power and memory information for NitroUI apps, built with Nitro 1.0.",
   "type": "module",
   "module": "./src/index.ts",
@@ -30,13 +30,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "nitro-core": "1.0.0-alpha.nightly.138.g43e09c161101"
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8"
   },
   "peerDependencies": {
     "nitro-ui-renderer": ">=0.3.0"
   },
   "devDependencies": {
-    "nitrogen": "1.0.0-alpha.nightly.138.g43e09c161101"
+    "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8"
   },
   "keywords": [
     "nitro-ui",

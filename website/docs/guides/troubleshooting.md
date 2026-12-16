@@ -7,7 +7,7 @@ description: Common surprises and their causes.
 
 ## `nitro-ui prepare` fails on the `nitro-core` version
 
-The package pins `nitro-core` `1.0.0-alpha.nightly.138.g43e09c161101`, and the NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK. Override `nitro-core` and `nitrogen` in the app's `package.json` as shown in [Installation](../getting-started/installation.md#align-nitro-core), then run `bun install` and `bun run nitro-ui prepare`.
+The NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK. `nitro-device-info` 0.1.1 and earlier pin a different nightly than NitroUI does. Update the package, remove any `nitro-core` and `nitrogen` overrides from the app's `package.json`, then run `bun install` and `bun run nitro-ui prepare`. See [Installation](../getting-started/installation.md#nitro-core-version).
 
 ## `modelName` is `iPhone` or `iPad`
 

@@ -35,12 +35,12 @@ Every method is synchronous except `isLocationEnabled` and `getUserAgent`, which
 | Requirement         | Version                                         |
 | ------------------- | ----------------------------------------------- |
 | `nitro-ui-renderer` | 0.3.0 or later (tested with 0.4.0)              |
-| `nitro-core`        | `1.0.0-alpha.nightly.138.g43e09c161101` exactly |
+| `nitro-core`        | `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly |
 | iOS                 | 16 or later                                     |
 
 ## Next steps
 
-- [Install the package](./getting-started/installation.md) and align `nitro-core`.
+- [Install the package](./getting-started/installation.md).
 - [Quick start](./getting-started/quick-start.md): read details and observe the battery in a component.
 - [Platform differences](./guides/platform-differences.md): which fields differ or are absent per platform.
 - [API reference](./api/device-info.md).

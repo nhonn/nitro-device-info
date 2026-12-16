@@ -3,7 +3,7 @@
 [![CI](https://github.com/nhonn/nitro-ui-device-info/actions/workflows/ci.yml/badge.svg)](https://github.com/nhonn/nitro-ui-device-info/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/nitro-device-info)](https://www.npmjs.com/package/nitro-device-info)
 
-Device, app, battery, memory and storage information for [NitroUI](https://nitro-ui.com) apps, built with Nitro 1.0 (`nitro-core` `1.0.0-alpha.nightly.138`).
+Device, app, battery, memory and storage information for [NitroUI](https://nitro-ui.com) apps, built with Nitro 1.0 (`nitro-core` `1.0.0-alpha.nightly.137`).
 
 ```sh
 bun add nitro-device-info
@@ -33,4 +33,4 @@ bun run example ios  # or android: run the example app
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the pull request checklist, and the [changelog](packages/nitro-device-info/CHANGELOG.md) for releases.
 
-The root `overrides` pin `nitro-core` and `nitrogen` to the same nightly for the whole workspace, including the NitroUI CLI that prepares the example.
+`packages/nitro-device-info` pins `nitro-core` and `nitrogen` to the nightly that the NitroUI SDK in `example` uses. Update them together with the SDK.
