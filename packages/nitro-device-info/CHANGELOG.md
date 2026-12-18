@@ -2,6 +2,13 @@
 
 All notable changes to `nitro-device-info` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Until 1.0, minor versions may contain breaking changes.
 
+## [0.1.3-beta.1] - 2026-12-18
+
+### Changed
+
+- Releases are published from GitHub Actions through npm trusted publishing, with provenance, and mirrored to GitHub Packages as `@nhonn/nitro-device-info`.
+- `repository`, `homepage` and `bugs` in `package.json` point to `nhonn/nitro-device-info`.
+
 ## [0.1.2] - 2026-12-16
 
 ### Changed
@@ -26,6 +33,7 @@ All notable changes to `nitro-device-info` are documented here. The format follo
 - `getPowerState` and `addOnPowerStateChangedListener`: battery level, battery state and power saving.
 - `getUsedMemory`, `getFontScale`, `getVendorId`, `isHeadphonesConnected`, `isPasscodeSet`, `isLocationEnabled`, `getUserAgent`, `getSystemFeatures` and `hasSystemFeature`.
 
+[0.1.3-beta.1]: https://github.com/nhonn/nitro-device-info/compare/v0.1.2...v0.1.3-beta.1
 [0.1.2]: https://github.com/nhonn/nitro-ui-device-info/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/nhonn/nitro-ui-device-info/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/nhonn/nitro-ui-device-info/commits/v0.1.0
