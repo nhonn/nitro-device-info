@@ -20,7 +20,7 @@ The package needs `nitro-ui-renderer` 0.3.0 or later. On Android it reads the ap
 
 ## `nitro-core` version
 
-The package depends on `nitro-core` `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly, the version that NitroUI 0.3.0 through 0.6.1 pin, so these releases need no `overrides`. The NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK.
+The package depends on `nitro-core` `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly, the version that NitroUI 0.3.0 through 0.7.0 pin, so these releases need no `overrides`. The NitroUI CLI requires every module to resolve the same `nitro-core` as the SDK.
 
 If you added `nitro-core` and `nitrogen` overrides for `nitro-device-info` 0.1.1 or earlier, remove them when you update.
 

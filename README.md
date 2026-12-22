@@ -35,7 +35,7 @@ No. It adds no Android manifest permission, no runtime prompt and no iOS require
 Those are React Native and Expo modules. `nitro-device-info` is a Nitro 1.0 module for NitroUI apps, linked by `nitro-ui prepare`, and exposes one `DeviceInfo` object whose methods are synchronous except `isLocationEnabled` and `getUserAgent`.
 
 **Which versions does it support?**
-It needs `nitro-ui-renderer` 0.3.0 or later and iOS 16 or later, and depends on the exact `nitro-core` nightly that NitroUI 0.3.0 through 0.6.1 pin, so those releases need no `overrides`.
+It needs `nitro-ui-renderer` 0.3.0 or later and iOS 16 or later, and depends on the exact `nitro-core` nightly that NitroUI 0.3.0 through 0.7.0 pin, so those releases need no `overrides`.
 
 ## Develop
 

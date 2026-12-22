@@ -11,7 +11,7 @@ bun run nitro-ui prepare
 
 The NitroUI CLI finds the package through its `nitro.json`, generates its bindings with the app's Nitrogen, links its Swift package into the iOS build and its Kotlin sources into the Android runtime library.
 
-The package depends on `nitro-core` `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly, the version that NitroUI 0.3.0 through 0.6.1 pin, so these releases need no `overrides`.
+The package depends on `nitro-core` `1.0.0-alpha.nightly.137.gd4793c40b8b8` exactly, the version that NitroUI 0.3.0 through 0.7.0 pin, so these releases need no `overrides`.
 
 ## Usage
 
