@@ -53,3 +53,5 @@ bun run example ios  # or android: run the example app
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the pull request checklist, and the [changelog](packages/nitro-device-info/CHANGELOG.md) for releases.
 
 `packages/nitro-device-info` pins `nitro-core` and `nitrogen` to the nightly that the NitroUI SDK in `example` uses. Update them together with the SDK.
+
+Part of [OtterSpark OSS](https://oss.otterspark.xyz/).
